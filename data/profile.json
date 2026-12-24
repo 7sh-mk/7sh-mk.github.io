@@ -266,6 +266,21 @@
   ],
   "certifications": [
     {
+      "name": "Applied Generative AI Essentials",
+      "issuer": {
+        "en": "Center for Research Excellence in High-Performance Computing, KAU",
+        "ar": "مركز التميز البحثي في الحوسبة عالية الأداء، جامعة الملك عبدالعزيز"
+      },
+      "date": "2026-12",
+      "image": {
+        "src": "assets/certificates/kau-hpc-applied-genai.webp",
+        "caption": {
+          "en": "Applied Generative AI Essentials, 5-day training program, King Abdulaziz University",
+          "ar": "Applied Generative AI Essentials، برنامج تدريبي لمدة خمسة أيام، جامعة الملك عبدالعزيز"
+        }
+      }
+    },
+    {
       "name": {
         "en": "Artificial Intelligence Concepts and Advanced Applications",
         "ar": "مفاهيم الذكاء الاصطناعي وتطبيقاته المتقدمة"
